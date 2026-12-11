@@ -32,6 +32,26 @@ const { asset } = Astro.props;
             {asset.vital && <Tag color="slate">Vital</Tag>}
         </div>
 
+        <div class="flex mb-3">
+            <Tag color="indigo" bold data-testid="asset-location">
+                <svg
+                    class="mr-1.5 h-3.5 w-3.5 shrink-0"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                >
+                    <path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                </svg>
+                {asset.location}
+            </Tag>
+        </div>
+
         <p class="text-slate-400 mb-4 text-sm line-clamp-3" data-testid="asset-summary">
             {asset.summary}
         </p>
