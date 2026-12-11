@@ -73,7 +73,7 @@ This repository is a GitHub template. When you create a new repository from it, 
 
 The workflow only runs on repositories created from the template (the `if: ${{ !github.event.repository.is_template }}` guard skips the template itself), and after creating the issues it removes itself and the `.github/bootstrap-issues/` folder in a cleanup commit so it never runs again.
 
-The starter intentionally leaves location labels off asset cards while retaining location data and detail-page labels for the workshop warm-up. The **Filter assets by type and status** issue (`workshop:filtering`) starts the longer feature exercise. Filtering, the TSDoc instruction addition, the `quality-checks` skill's results formatting, and `.github/agents/qa.agent.md` are left for learners to implement.
+Asset cards show location tags with a map-pin icon above the description, using the same asset data as the detail pages. The **Filter assets by type and status** issue (`workshop:filtering`) starts the longer feature exercise. Filtering, the TSDoc instruction addition, the `quality-checks` skill's results formatting, and `.github/agents/qa.agent.md` are left for learners to implement.
 
 The **Trace lock-gate requirements to code and tests** issue (`workshop:industrial`) is the industrial exercise: learners use Copilot to explain the Structured Text in `industrial/lock-gate/`, trace it against `REQUIREMENTS.md`, write a FAT test specification, and fix what they find. Copilot instructions for Structured Text are left for learners to write.
 
